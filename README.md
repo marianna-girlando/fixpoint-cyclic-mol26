@@ -1,5 +1,5 @@
 # Fixpoint logics and cyclic proofs 
-### Webpage for the project course Fixpoint logic and cyclic proofs, taught in the Master of Logic in January 2027
+### Webpage for the project course Fixpoint logic and cyclic proofs,  Master of Logic, January 2027
 ### [Lide Grotenhuis](https://www.illc.uva.nl/People/Staff/person/5049/Lide-Grotenhuis) and [Marianna Girlando](https://www.mariannagirlando.com/Girlando.html) 
 
 [Brief info about the content and organisation here]
