@@ -1,8 +1,14 @@
 # Fixpoint logics and cyclic proofs 
-### Webpage for the project course Fixpoint logic and cyclic proofs,  Master of Logic, January 2027
+### Master of Logic, January 2027
 ### [Lide Grotenhuis](https://www.illc.uva.nl/People/Staff/person/5049/Lide-Grotenhuis) and [Marianna Girlando](https://www.mariannagirlando.com/Girlando.html) 
 
-[Brief info about the content and organisation here]
+This webpage contains the schedule and the material for the course project  *Fixpoint logic and cyclic proofs*, taught in the Master of Logic (University of Amsterdam) in January 2027. 
+
+The course will introduce students to *fixpoint logics*, in particular to the modal mu-calculus and some of its fragments, and to *cyclic proofs*, which are proof systems suitable to represent fixpoint modalities. 
+
+The course comprises **six lectures**, given by Lide Grotenhuis, Marianna Girlando, and Yde Venema, and some **tutorials**, which will also serve as question hours. The lectures will take part in the first two weeks of the course. In these two weeks, students will also need to complete two sets of **homework exercises**. Afterwards, students will select a research paper from the [List of papers](#papers) below, study it independently, and give a **presentation** on its content to the class, in the last week of January or first days of February (see the [Schedule](#schedule)) below.  
+
+This webpage will be regularly updated throughout the course. 
 
 ### Table of Contents
 - [Schedule](#schedule)
@@ -18,44 +24,43 @@
 #### Week 1: Modal mu-calculus 
 - Tuesday 5 January
     - 9:30-10:00: Short introduction and organisation
-    - 10:00-12:00: **Lectue 1**, by Yde Venema, TBA (room TBA)
+    - 10:00-12:00: **Lectue 1**, *title TBA*, Yde Venema (online, link to be supplied)
 
 - Thursday 7 January 
-    - 10:00-12:00: **Tutorial** (room TBA)
+    - 10:00-12:00: **Tutorial** (online, link to be supplied)
 
 - Friday 8 January 
-    - 10:00-12:00: **Lectue 2**, by Yde Venema, TBA (room TBA)
+    - 10:00-12:00: **Lectue 2**, *title TBA*, Yde Venema (online, link to be supplied)
 
 
 #### Week 2: Cyclic proofs
 - Monday 11 January
-    - 11:00-13:00: **Lectue 3**, by Marianna Girlando, TBA (room TBA)
+    - 11:00-13:00: **Lectue 3**, *title TBA*, Marianna Girlando (room TBA)
 
 - Tuesday 12 January
-    - 11:00-13:00: **Lectue 4**, by Marianna Girlando, TBA (room TBA)
+    - 11:00-13:00: **Lectue 4**, *title TBA*, Marianna Girlando (room TBA)
 
 - Wednesday 13 January
-    - 11:00-13:00: **Lectue 5**, by Lide Grotenhuis, TBA (room TBA)
+    - 11:00-13:00: **Lectue 5**, *title TBA*, Lide Grotenhuis (room TBA)
 
 - Thuesday 14 January
-    - 11:00-13:00: **Lectue 6**, by Lide Grotenhuis, TBA (room TBA)
+    - 11:00-13:00: **Lectue 6**, *title TBA*, Lide Grotenhuis (room TBA)
     - 15:00-16:00: **Tutorial** (room TBA)
 
 
 
 #### Week 3: Self-study
-1 or 2 tutorials will be scheduled in this week, depending on need. These will be scheduled during Week 1. 
+1 or 2 tutorials will be scheduled in this week, depending on need. 
 
 #### Week 4: Self-study and presentations
-Presentations will be scheduled on **Thursday 28 Janaury**, **Friday 29 January**, **Monday 1 February**, and **Tuesday 2 February**. Precise time slots will be coordinated in Week 1 and Week 2. 
+Presentations will be scheduled on **Thursday 28 Janaury**, **Friday 29 January**, **Monday 1 February**, and **Tuesday 2 February**. Precise time slots will be coordinated in Week 1 and Week 2, depending on students' numbers and availablities. 
 
 
 
 ## Course material <a name="material"></a>
-The material will be regularly updated throughout the course. 
+TBA
 
-
-## Listo of papers <a name="papers"></a>
+## List of papers <a name="papers"></a>
 TBA
 
 
@@ -65,10 +70,13 @@ It is expected that participants have taken Introduction to Modal Logic and Proo
 
 
 ## Assessment and course rules <a name="assessment"></a> 
-To be detailed. 
+To successfully pass the course, students will need to complete all of the following: 
+- Hand in the homework exercises, and 
+- Read and present a research paper to class, and prepare an handout for the presentation.
 
+Attendance of the lectures is **mandatory**, as it is otherwise difficult to catch up with the material. Attendance of the tutorials  is strongly encouraged, to properly engage with and understand the material.  
 
 
 ## Contacts <a name="contacts"></a>
-For any question or comment, you can contact Lide or Marianna at "l.grotenhus _at_ uva _dot_ nl" and "m.girlando _at_ uva _dot_ nl".  
+To register for the course, and for any question or comment, you can contact Lide or Marianna at "l.grotenhuis _at_ uva _dot_ nl" and "m.girlando _at_ uva _dot_ nl".  
 
