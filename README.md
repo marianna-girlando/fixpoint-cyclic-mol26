@@ -43,7 +43,7 @@ This webpage will be regularly updated throughout the course.
 - Wednesday 13 January
     - 11:00-13:00: **Lectue 5**, *title TBA*, Lide Grotenhuis (room TBA)
 
-- Thuesday 14 January
+- Thursday 14 January
     - 11:00-13:00: **Lectue 6**, *title TBA*, Lide Grotenhuis (room TBA)
     - 15:00-16:00: **Tutorial** (room TBA)
 
