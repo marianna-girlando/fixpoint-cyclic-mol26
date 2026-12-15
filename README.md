@@ -27,7 +27,7 @@ This webpage will be regularly updated throughout the course.
     - 10:00-12:00: **Lectue 1**, *title TBA*, Yde Venema (online, link to be supplied)
 
 - Thursday 7 January 
-    - 10:00-12:00: **Tutorial** (online, link to be supplied)
+    - 10:00-12:00: **Tutorial** (on site, room TBA)
 
 - Friday 8 January 
     - 10:00-12:00: **Lectue 2**, *title TBA*, Yde Venema (online, link to be supplied)
@@ -35,17 +35,17 @@ This webpage will be regularly updated throughout the course.
 
 #### Week 2: Cyclic proofs
 - Monday 11 January
-    - 11:00-13:00: **Lectue 3**, *title TBA*, Marianna Girlando (room TBA)
+    - 11:00-13:00: **Lectue 3**, *title TBA*, Marianna Girlando (on site, room TBA)
 
 - Tuesday 12 January
-    - 11:00-13:00: **Lectue 4**, *title TBA*, Marianna Girlando (room TBA)
+    - 11:00-13:00: **Lectue 4**, *title TBA*, Marianna Girlando (on site, room TBA)
 
 - Wednesday 13 January
-    - 11:00-13:00: **Lectue 5**, *title TBA*, Lide Grotenhuis (room TBA)
+    - 11:00-13:00: **Lectue 5**, *title TBA*, Lide Grotenhuis (on site, room TBA)
 
 - Thursday 14 January
-    - 11:00-13:00: **Lectue 6**, *title TBA*, Lide Grotenhuis (room TBA)
-    - 15:00-16:00: **Tutorial** (room TBA)
+    - 11:00-13:00: **Lectue 6**, *title TBA*, Lide Grotenhuis (on site, room TBA)
+    - 15:00-16:00: **Tutorial** (on site, room TBA)
 
 
 
