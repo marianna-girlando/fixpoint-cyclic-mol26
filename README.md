@@ -24,27 +24,27 @@ This webpage will be regularly updated throughout the course.
 #### Week 1: Modal mu-calculus 
 - Tuesday 5 January
     - 9:30-10:00: Short introduction and organisation
-    - 10:00-12:00: **Lecture 1**, *title TBA*, Yde Venema (online, link to be supplied)
+    - 10:00-12:00: **Lecture 1**, *Modal mu-calculus: an introduction*, Yde Venema (online, link to be supplied)
 
 - Thursday 7 January 
     - 10:00-12:00: **Tutorial** (on site, room TBA)
 
 - Friday 8 January 
-    - 10:00-12:00: **Lecture 2**, *title TBA*, Yde Venema (online, link to be supplied)
+    - 10:00-12:00: **Lecture 2**, *Modal mu-calculus: games and algebras*, Yde Venema (online, link to be supplied)
 
 
 #### Week 2: Cyclic proofs
 - Monday 11 January
-    - 11:00-13:00: **Lecture 3**, *title TBA*, Marianna Girlando (on site, room TBA)
+    - 11:00-13:00: **Lecture 3**, *Introducing global cyclic proofs: the master modality*, Marianna Girlando (on site, room TBA)
 
 - Tuesday 12 January
-    - 11:00-13:00: **Lecture 4**, *title TBA*, Marianna Girlando (on site, room TBA)
+    - 11:00-13:00: **Lecture 4**, *Introducing local cyclic proofs: Propositional Dynamic Logic*, Marianna Girlando (on site, room TBA)
 
 - Wednesday 13 January
-    - 11:00-13:00: **Lecture 5**, *title TBA*, Lide Grotenhuis (on site, room TBA)
+    - 11:00-13:00: **Lecture 5**, *Global cyclic proofs for the modal mu-calculus*, Lide Grotenhuis (on site, room TBA)
 
 - Thursday 14 January
-    - 11:00-13:00: **Lecture 6**, *title TBA*, Lide Grotenhuis (on site, room TBA)
+    - 11:00-13:00: **Lecture 6**, *Local cyclic proofs for the modal mu-calculus*, Lide Grotenhuis (on site, room TBA)
     - 15:00-16:00: **Tutorial** (on site, room TBA)
 
 
@@ -59,6 +59,7 @@ Presentations will be scheduled on **Thursday 28 Janaury**, **Friday 29 January*
 
 ## Course material <a name="material"></a>
 TBA
+
 
 ## List of papers <a name="papers"></a>
 TBA
@@ -76,7 +77,8 @@ To successfully pass the course, students will need to complete all of the follo
 
 Attendance of the lectures is **mandatory**, as it is otherwise difficult to catch up with the material. Attendance of the tutorials  is strongly encouraged, to properly engage with and understand the material.  
 
+There will be two sets of **homework exercises**. These will be published on Monday 4th January and Monday 11th January, and have to be handed in by the end of the day of Tuesday 12th January and Tuesday 19th January respectively. Please typeset your solution with LaTeX or your favourite program, and email the pdf to Lide (l.m.grotenhuis _at_ uva _dot_ nl). 
 
 ## Contacts <a name="contacts"></a>
-To register for the course, and for any question or comment, you can contact Lide or Marianna at "l.grotenhuis _at_ uva _dot_ nl" and "m.girlando _at_ uva _dot_ nl".  
+To register for the course, and for any question or comment, you can contact Lide or Marianna at "l.m.grotenhuis _at_ uva _dot_ nl" and "m.girlando _at_ uva _dot_ nl".  
 
