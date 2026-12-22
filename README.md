@@ -13,6 +13,7 @@ This webpage will be regularly updated throughout the course.
 ### Table of Contents
 - [Schedule](#schedule)
 - [Course material](#material)
+- [Homework](#homework)
 - [List of papers](#papers)
 - [Prerequisites](#pre)
 - [Assessment and course rules](#assessment)
@@ -68,6 +69,8 @@ Here is the material for **week 1**:
 
 In **week 2**, we will cover Section 7 of the lecture notes, which will be supplemented by handouts. 
 
+## Homework <a name="homework"></a>
+TBA
 
 ## List of papers <a name="papers"></a>
 TBA
