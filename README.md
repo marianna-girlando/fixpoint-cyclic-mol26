@@ -24,28 +24,29 @@ This webpage will be regularly updated throughout the course.
 #### Week 1: Modal mu-calculus 
 - Tuesday 5 January
     - 9:30-10:00: Short introduction and organisation
-    - 10:00-12:00: **Lecture 1**, *Modal mu-calculus: an introduction*, Yde Venema (online, link to be supplied)
+    - 10:00-12:00: **Lecture 1**, *Modal mu-calculus: an introduction*, Yde Venema (online, at: [https://uva-live.zoom.us/j/65022273576](https://uva-live.zoom.us/j/65022273576))
+
 
 - Thursday 7 January 
-    - 10:00-12:00: **Tutorial** (on site, room TBA)
+    - 11:00-12:00: **Tutorial** (on site, room F1.15)
 
 - Friday 8 January 
-    - 10:00-12:00: **Lecture 2**, *Modal mu-calculus: games and algebras*, Yde Venema (online, link to be supplied)
+    - 10:00-12:00: **Lecture 2**, *Modal mu-calculus: games and algebras*, Yde Venema (online, at: [https://uva-live.zoom.us/j/65022273576](https://uva-live.zoom.us/j/65022273576))
 
 
 #### Week 2: Cyclic proofs
 - Monday 11 January
-    - 11:00-13:00: **Lecture 3**, *Introducing global cyclic proofs: the master modality*, Marianna Girlando (on site, room TBA)
+    - 11:00-13:00: **Lecture 3**, *Introducing global cyclic proofs: the master modality*, Marianna Girlando (on site, room F1.15)
 
 - Tuesday 12 January
-    - 11:00-13:00: **Lecture 4**, *Introducing local cyclic proofs: Propositional Dynamic Logic*, Marianna Girlando (on site, room TBA)
+    - 11:00-13:00: **Lecture 4**, *Introducing local cyclic proofs: Propositional Dynamic Logic*, Marianna Girlando (on site, room F1.15)
 
 - Wednesday 13 January
-    - 11:00-13:00: **Lecture 5**, *Global cyclic proofs for the modal mu-calculus*, Lide Grotenhuis (on site, room TBA)
+    - 11:00-13:00: **Lecture 5**, *Global cyclic proofs for the modal mu-calculus*, Lide Grotenhuis (on site, room F1.15)
 
 - Thursday 14 January
-    - 11:00-13:00: **Lecture 6**, *Local cyclic proofs for the modal mu-calculus*, Lide Grotenhuis (on site, room TBA)
-    - 15:00-16:00: **Tutorial** (on site, room TBA)
+    - 11:00-13:00: **Lecture 6**, *Local cyclic proofs for the modal mu-calculus*, Lide Grotenhuis (on site, room F1.15)
+    - 15:00-16:00: **Tutorial** (on site, room F1.15)
 
 
 
@@ -58,7 +59,14 @@ Presentations will be scheduled on **Thursday 28 Janaury**, **Friday 29 January*
 
 
 ## Course material <a name="material"></a>
-TBA
+We will cover several sections of Yde Venema's lecture notes  [*Lectures on the modal mu-calculus*](docs/mu-notes.pdf). 
+
+Here is the material for **week 1**: 
+- **Lecture 1** will cover sections 2.1, 2.2 and 2.3 of the lecture notes; 
+- **In preparation of Lecture 2**, review the sections covered in Lecture 1 and study section 2.5, 5.1 and 5.2; 
+- **Lecture 2** will cover sections 3.1 and 3.4. 
+
+In **week 2**, we will cover Section 7 of the lecture notes, which will be supplemented by handouts. 
 
 
 ## List of papers <a name="papers"></a>
