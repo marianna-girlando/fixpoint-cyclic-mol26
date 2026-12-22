@@ -23,15 +23,15 @@ This webpage will be regularly updated throughout the course.
 
 #### Week 1: Modal mu-calculus 
 - Tuesday 5 January
-    - 9:30-10:00: Short introduction and organisation
-    - 10:00-12:00: **Lecture 1**, *Modal mu-calculus: an introduction*, Yde Venema (online, at: [https://uva-live.zoom.us/j/65022273576](https://uva-live.zoom.us/j/65022273576))
+    - 9:30-10:00: Short introduction and organisation (online,  [https://uva-live.zoom.us/j/65022273576](https://uva-live.zoom.us/j/65022273576))
+    - 10:00-12:00: **Lecture 1**, *Modal mu-calculus: an introduction*, Yde Venema (online, [https://uva-live.zoom.us/j/65022273576](https://uva-live.zoom.us/j/65022273576))
 
 
 - Thursday 7 January 
     - 11:00-12:00: **Tutorial** (on site, room F1.15)
 
 - Friday 8 January 
-    - 10:00-12:00: **Lecture 2**, *Modal mu-calculus: games and algebras*, Yde Venema (online, at: [https://uva-live.zoom.us/j/65022273576](https://uva-live.zoom.us/j/65022273576))
+    - 10:00-12:00: **Lecture 2**, *Modal mu-calculus: games and algebras*, Yde Venema (online, [https://uva-live.zoom.us/j/65022273576](https://uva-live.zoom.us/j/65022273576))
 
 
 #### Week 2: Cyclic proofs
