@@ -77,26 +77,27 @@ The papers in the following list are grouped by theme, and they represent a star
 
 
 On cyclic proofs for fragments of the modal mu-calculus: 
-- M. Marti and T. Studer, *The Proof Theory of Common Knowledge*  (2018), https://home.inf.unibe.ch/thomas.studer/papers/CommonKnowledge.pdf
-- J. Rooduijn and L. Zenger, *An analytic proof system for common knowledge logic over S5* (AiML 2022), http://www.aiml.net/volumes/volume14/37-Rooduijn-Zenger.pdf
-- I. Kokkinis and T. Studer, *Cyclic proofs for Linear Temporal Logic* (2016), 
-https://home.inf.unibe.ch/thomas.studer/papers/CyclicProofs.pdf 
+- M. Marti and T. Studer, *The Proof Theory of Common Knowledge*  (2018): [https://home.inf.unibe.ch/thomas.studer/papers/CommonKnowledge.pdf](https://home.inf.unibe.ch/thomas.studer/papers/CommonKnowledge.pdf)
+- J. Rooduijn and L. Zenger, *An analytic proof system for common knowledge logic over S5* (AiML 2022): [http://www.aiml.net/volumes/volume14/37-Rooduijn-Zenger.pdf](http://www.aiml.net/volumes/volume14/37-Rooduijn-Zenger.pdf) 
+- I. Kokkinis and T. Studer, *Cyclic proofs for Linear Temporal Logic* (2016): 
+[https://home.inf.unibe.ch/thomas.studer/papers/CyclicProofs.pdf](https://home.inf.unibe.ch/thomas.studer/papers/CyclicProofs.pdf
+)
 - A. Das and D. Pous, *Non-wellfounded proof theory for
-(Kleene+action)(algebras+lattices)* (2012), 
-https://hal.science/hal-01703942v3/document
-- D. Shamkanov, *Circular Proofs for the Gödel–Löb Provability Logic* (Shamkanov), https://arxiv.org/abs/1401.4002 
-- B. Sierra Miranda and T. Studer, *Uniform Lyndon Interpolation via Non-wellfounded Proofs* (2026): https://arxiv.org/abs/2606.31890
+(Kleene+action)(algebras+lattices)* (2012): 
+[https://hal.science/hal-01703942v3/document](https://hal.science/hal-01703942v3/document)
+- D. Shamkanov, *Circular Proofs for the Gödel–Löb Provability Logic* (Shamkanov): [https://arxiv.org/abs/1401.4002](https://arxiv.org/abs/1401.4002) 
+- B. Sierra Miranda and T. Studer, *Uniform Lyndon Interpolation via Non-wellfounded Proofs* (2026): [https://arxiv.org/abs/2606.31890](https://arxiv.org/abs/2606.31890)
 
 On non-wellfounded proofs for Transitive Closure Logic: 
-- L. Cohen, *Non-well-founded Deduction for Induction and Coinduction* (2021), https://link.springer.com/chapter/10.1007/978-3-030-79876-5_1
+- L. Cohen, *Non-well-founded Deduction for Induction and Coinduction* (2021): [https://link.springer.com/chapter/10.1007/978-3-030-79876-5_1](https://link.springer.com/chapter/10.1007/978-3-030-79876-5_1) 
 
 On cyclic proofs for arithmetic: 
-- A. Simpson, Cyclic Arithmetic is equivalent to Peano Arithmetic (2017): https://dl.acm.org/doi/10.1007/978-3-662-54458-7_17 
-- G. Leigh and D. Wehr, *Unravelling Cyclic First-Order Arithmetic* (2025): https://arxiv.org/pdf/2507.20865 [advanced]
-- L. Beklemishev, D. Shamkanov and I. Smirnov, *Fragments of Arithmetic and Cyclic Proofs* (2025): https://arxiv.org/pdf/2502.06639 [advanced]
+- A. Simpson, Cyclic Arithmetic is equivalent to Peano Arithmetic (2017): [https://dl.acm.org/doi/10.1007/978-3-662-54458-7_17](https://dl.acm.org/doi/10.1007/978-3-662-54458-7_17)
+- G. Leigh and D. Wehr, *Unravelling Cyclic First-Order Arithmetic* (2025): [https://arxiv.org/pdf/2507.20865](https://arxiv.org/pdf/2507.20865) [advanced]
+- L. Beklemishev, D. Shamkanov and I. Smirnov, *Fragments of Arithmetic and Cyclic Proofs* (2025): [https://arxiv.org/pdf/2502.06639](https://arxiv.org/pdf/2502.06639) [advanced]
 
 On cyclic proofs for the modal mu-calculus:
-- B. Afshari and G. Leigh, *On closure ordinals for the modal mu-calculus* (2013): https://www.cs.ox.ac.uk/files/5627/AL13.pdf
+- B. Afshari and G. Leigh, *On closure ordinals for the modal mu-calculus* (2013): [https://www.cs.ox.ac.uk/files/5627/AL13.pdf](https://www.cs.ox.ac.uk/files/5627/AL13.pdf)
 
 
 
